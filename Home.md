@@ -1,1 +1,1 @@
-Welcome to the UnityObjectDatabase wiki!
+Welcome to the GameObjectDatabase wiki!
